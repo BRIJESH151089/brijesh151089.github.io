@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brijesh Yadav Games</title>
+<meta name="description" content="Brijesh Yadav Games – indie game developer working in Unity and XR.">
+<style>
+  :root {
+    --bg: #f6f3ee;
+    --surface: #ffffff;
+    --ink: #1d1b18;
+    --muted: #6b655c;
+    --line: #e3ddd3;
+    --accent: #c8501e;
+    --accent-ink: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161513;
+      --surface: #201e1b;
+      --ink: #f1ede6;
+      --muted: #a39c91;
+      --line: #34312c;
+      --accent: #e8703c;
+      --accent-ink: #161513;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 4rem 1.25rem 3rem;
+  }
+  header h1 {
+    margin: 0;
+    font-size: clamp(2rem, 7vw, 2.75rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  header p {
+    margin: 0.5rem 0 0;
+    color: var(--muted);
+    font-size: 1.125rem;
+  }
+  h2 {
+    margin: 3rem 0 1rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.25rem 1.375rem;
+  }
+  .card h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.25rem;
+  }
+  .card p {
+    margin: 0 0 1rem;
+    color: var(--muted);
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    align-items: center;
+  }
+  .btn {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .btn:hover { filter: brightness(1.08); }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  ul.links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+  }
+  ul.links li {
+    border-bottom: 1px solid var(--line);
+  }
+  ul.links a {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.85rem 0.125rem;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  ul.links a span { color: var(--muted); overflow-wrap: anywhere; text-align: right; }
+  ul.links a:hover { color: var(--accent); }
+  footer {
+    margin-top: 3rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Brijesh Yadav Games</h1>
+    <p>Indie game developer – Unity &amp; XR</p>
+  </header>
+
+  <section aria-labelledby="games">
+    <h2 id="games">Games</h2>
+    <article class="card">
+      <h3>Dabba Junction: Train Puzzle</h3>
+      <p>A train puzzle game for Android.</p>
+      <div class="actions">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.brijeshyadav.dabbajunction" rel="noopener">Get it on Google Play</a>
+        <a href="https://brijesh151089.github.io/Portfolio-Site/privacy/dabba-junction.html">Privacy Policy</a>
+      </div>
+    </article>
+  </section>
+
+  <section aria-labelledby="more">
+    <h2 id="more">More</h2>
+    <ul class="links">
+      <li><a href="https://brijesh151089.github.io/Portfolio-Site/">Portfolio <span>→</span></a></li>
+      <li><a href="mailto:brijeshyadav.games@gmail.com">Contact <span>brijeshyadav.games@gmail.com</span></a></li>
+    </ul>
+  </section>
+
+  <footer>© Brijesh Yadav Games</footer>
+</main>
+</body>
+</html>
