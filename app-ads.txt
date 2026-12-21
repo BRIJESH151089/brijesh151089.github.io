@@ -165,3 +165,4 @@ opera.com, pub6148735850944, RESELLER, 55a0c5fd61378de3
 programmaticx.ai, 84448, RESELLER, b42d42eb28400efa
 # Unity Ads – Brijesh Yadav Games org
 unity.com, 170281160, DIRECT, 96cabb5fbdde37a7
+google.com, pub-1492979929083900, DIRECT, f08c47fec0942fa0
