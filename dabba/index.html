@@ -132,7 +132,13 @@
   <h1>Dabba Junction: Train Puzzle</h1>
   <p class="tagline">Mumbai lunch-train puzzle — free on Android</p>
 
-  <a class="play" href="intent://details?id=com.brijeshyadav.dabbajunction#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.brijeshyadav.dabbajunction;end">Get it on Google Play</a>
+  <a class="play" id="play" href="https://play.google.com/store/apps/details?id=com.brijeshyadav.dabbajunction">Get it on Google Play</a>
+  <script>
+    if (/Android/i.test(navigator.userAgent)) {
+      document.getElementById("play").href =
+        "intent://details?id=com.brijeshyadav.dabbajunction#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.brijeshyadav.dabbajunction;end";
+    }
+  </script>
 
   <a class="alt" href="https://play.google.com/store/apps/details?id=com.brijeshyadav.dabbajunction">Or open the Google Play web page</a>
 
